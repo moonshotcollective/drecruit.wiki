@@ -8,7 +8,7 @@ RPC_URL=
 DB_URL=
 ```
 - `PORT` This variable is the port you want to run the server on.
-- `DB_URL` This variable can be any mongoDB server URL. You can spin up a local server or get a free one from (Atlas)[https://www.mongodb.com/cloud/atlas/register]
+- `DB_URL` This variable can be any mongoDB server URL. You can spin up a [local server](https://docs.mongodb.com/guides/server/install) or get a free one from [Atlas](https://www.mongodb.com/cloud/atlas/register)
 - `COOKIE_NAME` This variable should be the name of the session cookie.
 - `COOKIE_KEY` This variable should be a 32-byte seed encoded in hex format.
 ```js
