@@ -13,7 +13,7 @@ DB_URL=
 - `COOKIE_KEY` This variable should be a 32-byte seed encoded in hex format.
 ```js
 const crypto = require('crypto')
-console.log(toString(crypto.randomBytes(32), 'base16'))
+console.log(crypto.randomBytes(32).toString('hex'))
 ```
 - `DID_KEY` This variable should be a 32-byte seed encoded in hex format.
 - `CONTRACT_ADDRESS` This variable should be the address of your local network contract or the address you deployed the contract to (e.g. `0x50C6edc0d4204c8e8Af47Cc0773D3B16E8723e43` on Mumbai Testnet)
